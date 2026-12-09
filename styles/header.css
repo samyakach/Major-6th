@@ -1,0 +1,35 @@
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #beb800;
+  border: 3px solid #0e00cd;
+}
+
+#logo-image {
+    width: 200px;
+    display: block;
+    margin: 0px 0px;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.buttons a {
+  padding: 12px 24px;
+  background-color: #ff0000;
+  color: #00ffe1;
+  text-decoration: none;
+  border-radius: 6px;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.buttons a:hover {
+  background-color: #b70000;
+}
