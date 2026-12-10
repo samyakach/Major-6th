@@ -4,7 +4,7 @@ header {
   justify-content: space-between;
   align-items: center;  
   padding: 1rem 2rem;
-  background-color: #beb800;
+  background-color: hsl(0, 0%, 100%);
   border: 3px solid #0e00cd;
 }
 
@@ -22,8 +22,8 @@ header {
 
 .buttons a {
   padding: 12px 24px;
-  background-color: #ff0000;
-  color: #00ffe1;
+  background-color: #fffc31;
+  color: #939494;
   text-decoration: none;
   border-radius: 6px;
   font-family: sans-serif;
@@ -31,5 +31,5 @@ header {
 }
 
 .buttons a:hover {
-  background-color: #b70000;
+  background-color: #ffffff;
 }
