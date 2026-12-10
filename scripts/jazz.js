@@ -3,17 +3,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5eee2;
-            margin: 0;
-        }
+
 
         .jazz-container {
             max-width: 700px;
             margin: 50px auto;
             padding: 30px;
-            background: #30251d;
+            background: #000000;
             color: white;
             border-radius: 15px;
             text-align: center;
@@ -21,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         .jazz-container h1 {
-            color: #d6a85c;
+            color: #6e6e6d;
         }
 
         .jazz-question {
@@ -36,14 +32,14 @@ document.addEventListener("DOMContentLoaded", function () {
             margin: 10px 0;
             border: none;
             border-radius: 8px;
-            background: #66503a;
+            background: #0f0e0d;
             color: white;
             cursor: pointer;
             font-size: 16px;
         }
 
         .jazz-answers button:hover {
-            background: #947348;
+            background: #000000;
         }
 
         .jazz-answers button:disabled {
@@ -51,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         .jazz-next {
-            background: #b48745;
+            background: #cecece;
             display: none;
         }
 

@@ -3,11 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #eee8f5;
-            margin: 0;
-        }
+
 
         .rb-container {
             max-width: 700px;
@@ -21,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         .rb-container h1 {
-            color: #c5a0ed;
+            color: #f1aa10;
         }
 
         .rb-question {

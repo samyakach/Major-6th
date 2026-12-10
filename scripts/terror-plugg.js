@@ -3,11 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #e9e9e9;
-            margin: 0;
-        }
 
         .terror-container {
             max-width: 700px;
@@ -21,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         .terror-container h1 {
-            color: #b94b4b;
+            color: #fff238;
         }
 
         .terror-question {

@@ -3,11 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4e8f5;
-            margin: 0;
-        }
+
 
         .pop-container {
             max-width: 700px;

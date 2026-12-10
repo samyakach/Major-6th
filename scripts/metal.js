@@ -3,12 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #e5e5e5;
-            margin: 0;
-        }
-
         .metal-container {
             max-width: 700px;
             margin: 50px auto;

@@ -3,11 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const style = document.createElement("style");
     style.textContent = `
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5eee4;
-            margin: 0;
-        }
 
         .country-container {
             max-width: 700px;
