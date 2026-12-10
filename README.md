@@ -1,7 +1,5 @@
 # Major 6th
 
-boolymon living conditions
-
 ### Project Overview
 
 Major-6th is a music information website designed to introduce users to six different music genres. The website provides descriptions of each genre, and highlights notable artists associated with each genre.
@@ -71,6 +69,8 @@ terror-plugg.css – Terror Plugg page styling
 pop.css – Pop page styling
 
 ### How to View
+
+[Major 6th](https://samyakach.github.io/Major-6th/index.html)
 
 
 ### Sources
