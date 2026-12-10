@@ -1,0 +1,37 @@
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F5EBD8;
+    margin: 30px
+}
+
+header {
+    background-color: #E6D2B5;
+    border: 5px solid #795438;
+}
+
+.buttons a {
+    background-color: #795438;
+    color: #FFF4E2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.buttons a:hover {
+    background-color: #A65D3F;
+    color: white;
+}
+
+h1 {
+    color: #793D2B;
+    font-size: 32px;
+}
+
+p {
+    color: #4B382A;
+    line-height: 1.6;
+}
+
+ul {
+    color: #4B382A;
+    line-height: 1.8;
+}

@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7C8E0;
+    margin: 30px;
+}
+
+header {
+    background-color: #FFFFFF;
+    border: 5px solid #D63384;
+}
+
+.buttons a {
+    background-color: #D63384;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.buttons a:hover {
+    background-color: #8E44AD;
+    color: white;
+}
+
+h1 {
+    color: #8E44AD;
+    font-size: 32px;
+}
+
+p {
+    color: #29213D;
+    line-height: 1.6;
+}
+
+ul {
+    color: #29213D;
+    line-height: 1.8;
+}
