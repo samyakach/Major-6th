@@ -73,7 +73,9 @@ pop.css – Pop page styling
 ### How to View
 
 
-### sources
+### Sources
+
+*Sources also in the Notion*
 
 Album of the Year. Terror plugg. https://www.albumoftheyear.org/genre/1142-terror-plugg/
 
@@ -87,4 +89,7 @@ W3Schools. CSS flexbox. https://www.w3schools.com/css/css3_flexbox.asp
 
 ### AI Usage Statement
 
-No artificial intelligence tools were used in the creation of this website
+*AI Usage history in Notion as welll*
+
+AI was used in this website to get ideas of how to make the website interactive.
+The idea used was a short quiz for each genre, the AI then helped in coding the quiz.
