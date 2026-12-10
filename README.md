@@ -88,3 +88,4 @@ W3Schools. CSS flexbox. https://www.w3schools.com/css/css3_flexbox.asp
 ### AI Usage Statement
 
 No artificial intelligence tools were used in the creation of this website
+(Other than CSS: https://chatgpt.com/share/6b1af6ce-7880-83ea-8ded-b8ba4a7b2165 , https://chatgpt.com/share/6b1af6ea-56fc-83ea-ab74-b3a8823911f4)
