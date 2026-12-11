@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
             max-width: 700px;
             margin: 50px auto;
             padding: 30px;
-            background: #191919;
+            background: #ec1818;
             color: white;
             border-radius: 15px;
             text-align: center;

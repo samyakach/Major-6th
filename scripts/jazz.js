@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
             max-width: 700px;
             margin: 50px auto;
             padding: 30px;
-            background: #000000;
+            background: #676767;
             color: white;
             border-radius: 15px;
             text-align: center;
@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         .jazz-container h1 {
-            color: #6e6e6d;
+            color: #000000;
         }
 
         .jazz-question {
